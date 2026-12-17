@@ -1,0 +1,38 @@
+{
+  "name": "Tài liệu giới thiệu dịch vụ",
+  "title": "Từ hồ sơ dịch vụ đến bộ giới thiệu đã duyệt",
+  "icon": "▧",
+  "color": "#86acff",
+  "steps": [
+    [
+      "017",
+      "Xác định giá trị dịch vụ",
+      "Agent Phát triển sản phẩm đối chiếu hồ sơ và xác định điểm khác biệt.",
+      "Hồ sơ giá trị dịch vụ"
+    ],
+    [
+      "042",
+      "Viết nội dung giới thiệu",
+      "Agent Viết nội dung dùng hồ sơ giá trị để viết lợi ích, bằng chứng và lời kêu gọi hành động.",
+      "Bản nháp nội dung giới thiệu"
+    ],
+    [
+      "047",
+      "Thiết kế bộ tài liệu",
+      "Agent Thiết kế đồ họa dàn trang bản nháp theo nhận diện thương hiệu.",
+      "Brochure nháp và tệp nguồn"
+    ],
+    [
+      "077",
+      "Điều phối lượt duyệt",
+      "Trợ lý điều hành gom tài liệu và phân công người duyệt theo thời hạn.",
+      "Gói tài liệu chờ duyệt"
+    ],
+    [
+      null,
+      "Chủ dịch vụ duyệt",
+      "Chủ dịch vụ đối chiếu phạm vi, thông tin và hình ảnh. Nếu có mục chưa đạt, ghi lại và chuyển về người phụ trách bước tương ứng.",
+      "Bộ giới thiệu đã duyệt"
+    ]
+  ]
+}

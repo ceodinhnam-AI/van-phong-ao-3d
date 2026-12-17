@@ -12,6 +12,14 @@ Mỗi phiên là một nhân viên robot có bàn riêng:
 
 ---
 
+## Mẫu Văn phòng 3D NP Media
+
+Mở `public/demo-3d/index.html` sau khi tải repo để xem khuôn viên và chạy thử 5 kịch bản bàn giao giữa các Agent. Nếu đang chạy ứng dụng ở cổng mặc định, mẫu có tại `http://localhost:7788/demo-3d/index.html`. Bản mẫu dùng dữ liệu minh họa trong repo.
+
+- Cách điều khiển camera, quy trình thiết kế và kiểm tra luồng bàn giao. [Hướng dẫn mô phỏng](docs/MO-PHONG-VAN-PHONG-3D.md)
+- Đối tượng mẫu để thêm kịch bản mới vào danh sách tự chạy. [Template JSON](mau/kich-ban-phoi-hop-3d.json)
+- Văn phòng 3D mở mặc định trên website doanh nghiệp. [Bản công khai NP Media](https://ai-agent-np-media.vercel.app/)
+
 ## Cách nhanh nhất: gửi link này cho agent của bạn
 
 Mở Claude Code hoặc Codex **trong thư mục dự án của bạn** và gõ:
